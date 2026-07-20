@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>View Students | EduTrack</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🎓 EduTrack</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="add_student.html">Add Student</a></li>
+      <li><a href="view_students.html" class="active">View Students</a></li>
+      <li><a href="php/students.php">PHP View</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-full">
+    <div class="table-header">
+      <div>
+        <h2>📊 All Students</h2>
+        <p id="recordCount">Loading records...</p>
+      </div>
+      <div class="table-controls">
+        <input type="text" id="searchInput" placeholder="🔍 Search by name or ID..." oninput="filterStudents()"/>
+        <select id="courseFilter" onchange="filterStudents()">
+          <option value="">All Courses</option>
+          <option value="Computer Science">Computer Science</option>
+          <option value="Information Technology">Information Technology</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Mechanical">Mechanical</option>
+          <option value="Civil">Civil</option>
+        </select>
+        <button class="btn-danger" onclick="clearAllStudents()">🗑 Clear All</button>
+      </div>
+    </div>
+
+    <div id="no-data" class="no-data hidden">
+      <span>📭</span>
+      <p>No students found. <a href="add_student.html">Add one now!</a></p>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Course</th>
+            <th>Email</th>
+            <th>Marks</th>
+            <th>Grade</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="studentBody">
+          <!-- Rows inserted by JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SUMMARY BAR -->
+    <div class="summary-bar" id="summaryBar"></div>
+  </div>
+
+  <!-- EDIT MODAL -->
+  <div class="modal-overlay hidden" id="editModal">
+    <div class="modal-box">
+      <h3>✏️ Edit Student</h3>
+      <input type="hidden" id="editIndex"/>
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" id="editName"/>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Age</label>
+          <input type="number" id="editAge"/>
+        </div>
+        <div class="form-group">
+          <label>Gender</label>
+          <select id="editGender">
+            <option>Male</option><option>Female</option><option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Course</label>
+        <select id="editCourse">
+          <option>Computer Science</option>
+          <option>Information Technology</option>
+          <option>Electronics</option>
+          <option>Mechanical</option>
+          <option>Civil</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Marks</label>
+        <input type="number" id="editMarks" min="0" max="100"/>
+      </div>
+      <div class="form-actions">
+        <button class="btn-primary" onclick="saveEdit()">💾 Save</button>
+        <button class="btn-outline" onclick="closeModal()">✖ Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2024 EduTrack — Student Management System | Mini Project</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/view.js"></script>
+</body>
+</html>

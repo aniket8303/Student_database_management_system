@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🎓 EduTrack</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="add_student.html">Add Student</a></li>
+      <li><a href="view_students.html">View Students</a></li>
+      <li><a href="php/students.php">PHP View</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="badge">Mini Project</span>
+      <h1>Student <br/><span class="highlight">Management</span><br/>System</h1>
+      <p>A full-stack web application built with <strong>HTML, CSS, JavaScript, JSP, Servlet & PHP</strong> — manage student records with ease.</p>
+      <div class="hero-btns">
+        <a href="add_student.html" class="btn-primary">+ Add Student</a>
+        <a href="view_students.html" class="btn-outline">View Records</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="stat-grid">
+        <div class="stat-box">
+          <span class="stat-num" id="totalCount">0</span>
+          <span class="stat-label">Students</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Courses</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Free</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">A+</span>
+          <span class="stat-label">Grade</span>
+        </div>
+      </div>
+      <p class="card-note">📌 Data stored in browser localStorage (JS demo)</p>
+    </div>
+  </section>
+
+  <!-- TECH STACK SECTION -->
+  <section class="tech-section">
+    <h2>Technologies Used</h2>
+    <div class="tech-grid">
+      <div class="tech-card html">
+        <span class="tech-icon">🌐</span>
+        <h3>HTML5</h3>
+        <p>Structure & Forms</p>
+      </div>
+      <div class="tech-card css">
+        <span class="tech-icon">🎨</span>
+        <h3>CSS3</h3>
+        <p>Styling & Animations</p>
+      </div>
+      <div class="tech-card js">
+        <span class="tech-icon">⚡</span>
+        <h3>JavaScript</h3>
+        <p>Client-side Logic</p>
+      </div>
+      <div class="tech-card servlet">
+        <span class="tech-icon">☕</span>
+        <h3>Servlet</h3>
+        <p>Java Backend</p>
+      </div>
+      <div class="tech-card jsp">
+        <span class="tech-icon">📄</span>
+        <h3>JSP</h3>
+        <p>Dynamic Pages</p>
+      </div>
+      <div class="tech-card php">
+        <span class="tech-icon">🐘</span>
+        <h3>PHP</h3>
+        <p>Server Scripting</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2024 EduTrack — Student Management System | Mini Project</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

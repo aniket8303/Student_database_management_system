@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Student | EduTrack</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🎓 EduTrack</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="add_student.html" class="active">Add Student</a></li>
+      <li><a href="view_students.html">View Students</a></li>
+      <li><a href="php/students.php">PHP View</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="form-container">
+      <div class="form-header">
+        <h2>➕ Add New Student</h2>
+        <p>Fill in the details below to register a new student</p>
+      </div>
+
+      <!-- SUCCESS / ERROR MESSAGES -->
+      <div id="msg-box" class="msg-box hidden"></div>
+
+      <div class="form-body">
+        <div class="form-group">
+          <label for="studentId">Student ID *</label>
+          <input type="text" id="studentId" placeholder="e.g. STU001" maxlength="10"/>
+          <span class="field-hint">Unique ID for each student</span>
+        </div>
+
+        <div class="form-group">
+          <label for="studentName">Full Name *</label>
+          <input type="text" id="studentName" placeholder="e.g. Rahul Sharma"/>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="studentAge">Age *</label>
+            <input type="number" id="studentAge" placeholder="e.g. 20" min="15" max="35"/>
+          </div>
+          <div class="form-group">
+            <label for="studentGender">Gender *</label>
+            <select id="studentGender">
+              <option value="">-- Select --</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="studentCourse">Course *</label>
+          <select id="studentCourse">
+            <option value="">-- Select Course --</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="Civil">Civil</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="studentEmail">Email *</label>
+          <input type="email" id="studentEmail" placeholder="e.g. rahul@example.com"/>
+        </div>
+
+        <div class="form-group">
+          <label for="studentMarks">Total Marks (out of 100)</label>
+          <input type="number" id="studentMarks" placeholder="e.g. 85" min="0" max="100"/>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn-primary" onclick="addStudent()">💾 Save Student</button>
+          <button class="btn-outline" onclick="resetForm()">🔄 Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUICK PREVIEW -->
+    <div class="preview-panel">
+      <h3>📋 Student Preview</h3>
+      <div class="preview-card" id="previewCard">
+        <div class="preview-avatar" id="previewAvatar">?</div>
+        <div class="preview-info">
+          <p><strong>ID:</strong> <span id="pId">—</span></p>
+          <p><strong>Name:</strong> <span id="pName">—</span></p>
+          <p><strong>Age:</strong> <span id="pAge">—</span></p>
+          <p><strong>Gender:</strong> <span id="pGender">—</span></p>
+          <p><strong>Course:</strong> <span id="pCourse">—</span></p>
+          <p><strong>Email:</strong> <span id="pEmail">—</span></p>
+          <p><strong>Marks:</strong> <span id="pMarks">—</span></p>
+          <p><strong>Grade:</strong> <span id="pGrade">—</span></p>
+        </div>
+      </div>
+      <a href="view_students.html" class="btn-outline" style="width:100%;text-align:center;margin-top:1rem;display:block;">📊 View All Students</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2024 EduTrack — Student Management System | Mini Project</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
