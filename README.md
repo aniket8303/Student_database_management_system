@@ -1,4 +1,5 @@
 # 🎓 EduTrack — Student Management System
+
 ## Mini Project | HTML + CSS + JavaScript + JSP + Servlet + PHP
 
 ---
@@ -37,6 +38,7 @@ StudentManagement/
 ## 🚀 HOW TO RUN
 
 ### ✅ Part 1: HTML + CSS + JavaScript (No Server Needed)
+
 1. Open `index.html` directly in any browser
 2. Navigate using the navbar:
    - **Add Student** → Fill form → Click Save
@@ -46,6 +48,7 @@ StudentManagement/
 ---
 
 ### ☕ Part 2: JSP + Servlet (Requires Apache Tomcat)
+
 1. Install [Apache Tomcat](https://tomcat.apache.org/) (v9 or v10)
 2. Copy this entire folder to: `tomcat/webapps/StudentManagement/`
 3. Compile the Servlet:
@@ -56,7 +59,7 @@ StudentManagement/
    - Windows: `bin/startup.bat`
    - Linux/Mac: `bin/startup.sh`
 5. Open browser: `http://localhost:8080/StudentManagement/`
-6. JSP pages: 
+6. JSP pages:
    - `http://localhost:8080/StudentManagement/add_student.jsp`
    - `http://localhost:8080/StudentManagement/view_students.jsp`
    - `http://localhost:8080/StudentManagement/StudentServlet?action=view`
@@ -64,6 +67,7 @@ StudentManagement/
 ---
 
 ### 🐘 Part 3: PHP (Requires XAMPP / WAMP / LAMP)
+
 1. Install [XAMPP](https://www.apachefriends.org/) (includes Apache + PHP)
 2. Copy project to: `xampp/htdocs/StudentManagement/`
 3. Start XAMPP → Start **Apache**
@@ -73,14 +77,14 @@ StudentManagement/
 
 ## 🛠️ TECHNOLOGIES EXPLAINED
 
-| Technology | File | Purpose |
-|---|---|---|
-| **HTML5** | `index.html`, `add_student.html`, `view_students.html` | Structure & Forms |
-| **CSS3** | `css/style.css` | Dark theme, layout, responsive |
-| **JavaScript** | `js/app.js`, `js/form.js`, `js/view.js` | Client-side logic, localStorage |
-| **JSP** | `add_student.jsp`, `view_students.jsp` | Server-side Java HTML rendering |
-| **Servlet** | `WEB-INF/classes/StudentServlet.java` | Java backend, handles GET/POST |
-| **PHP** | `php/students.php` | Server-side scripting, form handling |
+| Technology     | File                                                   | Purpose                              |
+| -------------- | ------------------------------------------------------ | ------------------------------------ |
+| **HTML5**      | `index.html`, `add_student.html`, `view_students.html` | Structure & Forms                    |
+| **CSS3**       | `css/style.css`                                        | Dark theme, layout, responsive       |
+| **JavaScript** | `js/app.js`, `js/form.js`, `js/view.js`                | Client-side logic, localStorage      |
+| **JSP**        | `add_student.jsp`, `view_students.jsp`                 | Server-side Java HTML rendering      |
+| **Servlet**    | `WEB-INF/classes/StudentServlet.java`                  | Java backend, handles GET/POST       |
+| **PHP**        | `php/students.php`                                     | Server-side scripting, form handling |
 
 ---
 
@@ -107,5 +111,3 @@ StudentManagement/
 6. **PHP** → Server-side scripting, `$_POST` for form data, `foreach` for loops, runs on Apache
 
 ---
-
-*© 2024 EduTrack — Student Management System*
